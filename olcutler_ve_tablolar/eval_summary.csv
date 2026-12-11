@@ -1,0 +1,11 @@
+model_path,precision,recall,mAP50,mAP50_95,AP50_Tehdit,AP50_Dost,AP50_Notr,val_sec
+UAV_YOLO_Project/Cikis_Oncesi_Tam_Kayit/kayit_20261130_0034/content_runs/detect/rtdetr_l_dengeli_35ep/weights/best.pt,0.8262,0.7854,0.8263,0.567,0.8883,0.7946,0.7962,72.62
+UAV_YOLO_Project/Cikis_Oncesi_Tam_Kayit/kayit_20261130_0034/content_runs/detect/rtdetr_l_stabil_ft/weights/best.pt,0.3658,0.3108,0.0705,0.0352,0.0947,0.0633,0.0534,66.67
+UAV_YOLO_Project/Cikis_Oncesi_Tam_Kayit/kayit_20261130_0034/content_runs/detect/rtdetr_l_temiz_20ep/weights/best.pt,0.2945,0.64,0.377,0.2586,0.324,0.2828,0.5242,67.42
+UAV_YOLO_Project/FineTune_OnIslem_3Model/ft_yolo11s_onislem_sis_yagmur/weights/best.pt,0.8844,0.808,0.8587,0.5513,0.9071,0.8619,0.8071,24.9
+UAV_YOLO_Project/FineTune_OnIslem_3Model/ft_yolov8n_onislem_sis_yagmur/weights/best.pt,0.8482,0.7988,0.8388,0.5485,0.8936,0.8218,0.8011,19.04
+UAV_YOLO_Project/FineTune_OnIslem_3Model/ft_yolov8s_onislem_sis_yagmur/weights/best.pt,0.845,0.7918,0.8394,0.5409,0.8811,0.8572,0.7799,25.49
+UAV_YOLO_Project/Kisa_Epoch_Egitimler/yolov8n_kisa_epoch_sis_yagmur/weights/best.pt,0.8418,0.7748,0.8433,0.5375,0.8997,0.8109,0.8195,21.76
+UAV_YOLO_Project/OnIslem_mAP_Kurtarma/runs_yedek/detect/onislemli_map_yolo11s/weights/best.pt,0.8123,0.7544,0.8115,0.5017,0.8876,0.7874,0.7596,29.12
+UAV_YOLO_Project/Ortak_Egitimler_OnIslem_SisYagmur/ortak_yolo11s_onislem_sis_yagmur/weights/best.pt,0.8829,0.8057,0.8585,0.5566,0.9093,0.8677,0.7984,24.07
+UAV_YOLO_Project/Ortak_Egitimler_OnIslem_SisYagmur/ortak_yolov8n_onislem_sis_yagmur/weights/best.pt,0.8355,0.8062,0.8464,0.557,0.8964,0.8353,0.8075,18.82
