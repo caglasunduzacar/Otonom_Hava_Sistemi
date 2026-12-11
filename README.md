@@ -1,20 +1,14 @@
 # Otonom Hava Sistemi — İHA Görüntülerinde Nesne Tespiti ve Durumsal Farkındalık
 
-Bu depo; proje kapsamındaki **7 temel modelin** eğitim/test aşamaları, sınıflandırma ölçütleri, grafikleri ve kural tabanlı durumsal farkındalık modülünü içerir.
+Bu depo; proje kapsamındaki **7 temel modelin** mevcut eğitim kayıtlarını (`results.csv`, `results.png`, `args.yaml`), güncel test grafiklerini ve karışıklık matrislerini, aynı görsel üzerindeki karşılaştırmalı tespit/risk çıktılarını ve kural tabanlı durumsal farkındalık modülünü içerir.
 
-## Veri Bölünmesi
-- **Sınıflar:** `Tehdit` (`drone`, `tank`), `Dost` (`soldier`), `Nötr` (`people`)
-- **Train:** 1.705 görüntü (3.814 nesne)
-- **Valid:** 1.194 görüntü (1.857 nesne)
-- **Test:** 402 görüntü (633 nesne; 58 Dost)
-- **Test Synthetic:** 794 etiketsiz görüntü (yalnızca nitel görsel gözlem)
-
-## Aşamalar ve Sınıflandırma Ölçütleri
-1. **Temel ve Zorlu Hava Eğitimleri:** Hafif sis/yağmur ve CLAHE + Unsharp ön işleme modelleri.
-2. **İnce Ayar ve Ortak Eğitim:** YOLOv8n, YOLOv8s ve YOLO11s modellerinde ortak veri + sis/yağmur eğitimleri.
-3. **Transformer Karşılaştırması:** RT-DETR-L (`rtdetr_l_dengeli_35ep`) ile CNN modellerinin karşılaştırılması.
-4. **Ölçüt ve Eşik Değerlendirmesi:** `conf=0.001` (mAP@0.50, mAP@0.50:0.95), tepe F1 ve `conf=0.25` karışıklık matrisi ölçümleri.
-5. **Durumsal Farkındalık:** `kodlar/durumsal_farkindalik_motoru.py` ile `DUSUK`, `ORTA`, `YUKSEK`, `KRITIK` risk seviyeleri.
+## Klasör Yapısı
+- `egitim_ve_test/<model_adi>/egitim/`: Her modelin eğitim parametreleri (`args.yaml`), epoch metrikleri (`results.csv`) ve eğitim eğrileri (`results.png`)
+- `egitim_ve_test/<model_adi>/test_grafikleri/`: Güncel test kümesi (402 görüntü) karışıklık matrisleri, PR ve F1 eğrileri
+- `ornek_gorsel_ciktilari/`: Aynı test görselleri üzerinde modellerin tespit ve durumsal farkındalık çıktıları
+- `olcutler_ve_tablolar/`: Valid/test karşılaştırma, eşik doğrulama, TTA ve ablasyon tabloları
+- `kodlar/durumsal_farkindalik_motoru.py`: Kural tabanlı tehdit/risk değerlendirme modülü
+- `modeller/MODEL_REFERANSLARI.md`: 7 modelin Google Drive `best.pt` konumları
 
 ## Seçili 7 Modelin Test Sonuçları (`imgsz=640`, `402` Test Görüntüsü)
 | Model | Mimari | Test mAP@0.50 | Test mAP@0.50:0.95 | Tepe F1 | Hız (ms) |

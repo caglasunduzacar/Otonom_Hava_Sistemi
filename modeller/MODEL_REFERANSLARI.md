@@ -1,7 +1,5 @@
 # Seçili 7 Modelin Google Drive Ağırlık Konumları
 
-Dosya boyutu sınırı nedeniyle `.pt` dosyaları Drive üzerinde saklanmaktadır:
-
 1. **yolov8n_sis_yagmur:** `UAV_YOLO_Project/runs/detect/uav_yolov8n_hafif_sis_yagmur/weights/best.pt`
 2. **yolov8n_clahe_unsharp:** `UAV_YOLO_Project/runs/detect/clahe_unsharp_yolov8n_train/weights/best.pt`
 3. **yolov8n_ortak_sis_yagmur:** `UAV_YOLO_Project/Ortak_Egitimler_OnIslem_SisYagmur/ortak_yolov8n_onislem_sis_yagmur/weights/best.pt`
