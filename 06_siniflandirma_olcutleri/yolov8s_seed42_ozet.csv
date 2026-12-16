@@ -1,0 +1,2 @@
+model,seed,best_mAP50,best_mAP50_95,best_pt
+yolov8s,42,0.86174,0.57695,/content/drive/MyDrive/Yeni_Proje_UAV_YOLO_3Seed/yolov8s_seed42/best.pt

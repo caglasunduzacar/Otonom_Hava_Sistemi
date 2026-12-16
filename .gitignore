@@ -1,0 +1,8 @@
+*.pt
+*.pth
+*.onnx
+*.avi
+*.mp4
+*.pyc
+__pycache__/
+.DS_Store

@@ -1,0 +1,4 @@
+seed,epochs_in_csv,best_pt_var,results_csv_var,last_pt_var,best_mAP50,best_mAP50_95,kaynak_best
+42,92,True,True,True,0.8706,0.5985,/content/drive/MyDrive/Yeni_Proje_UAV_YOLO_3Seed/runs/yolov9s_seed42/weights/best.pt
+123,94,True,True,True,0.8669,0.5884,/content/drive/MyDrive/Yeni_Proje_UAV_YOLO_3Seed/runs/yolov9s_seed123/weights/best.pt
+777,100,True,True,True,0.8744,0.597,/content/drive/MyDrive/Yeni_Proje_UAV_YOLO_3Seed/yolov9s_seed777/best.pt

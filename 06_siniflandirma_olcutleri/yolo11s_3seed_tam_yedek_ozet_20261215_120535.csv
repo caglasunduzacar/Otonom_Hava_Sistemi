@@ -1,0 +1,4 @@
+model,seed,epochs,best_pt,results_csv,last_pt,best_mAP50,best_mAP50_95,yedek_klasor
+yolo11s,42,100,True,True,True,0.8695,0.59385,/content/drive/MyDrive/Yeni_Proje_UAV_YOLO_3Seed/YOLO11S_TAM_YEDEK/yolo11s_seed42
+yolo11s,123,100,True,True,True,0.85257,0.57312,/content/drive/MyDrive/Yeni_Proje_UAV_YOLO_3Seed/YOLO11S_TAM_YEDEK/yolo11s_seed123
+yolo11s,777,96,True,True,True,0.8604,0.5768,/content/drive/MyDrive/Yeni_Proje_UAV_YOLO_3Seed/YOLO11S_TAM_YEDEK/yolo11s_seed777
