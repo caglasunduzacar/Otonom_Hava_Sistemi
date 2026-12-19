@@ -1,0 +1,4 @@
+varyant,P,R,mAP50,mAP50_95
+yolov8s_base,0.8649,0.8194,0.8056,0.5536
+yolov8s_finetuned,0.8684,0.8389,0.8132,0.5752
+fark_ft_eksi_base,0.0035,0.0195,0.0076,0.0216

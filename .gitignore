@@ -1,8 +1,11 @@
 *.pt
 *.pth
 *.onnx
-*.avi
+*.engine
 *.mp4
-*.pyc
+*.mkv
+*.mov
+*.zip
+*.tar.gz
 __pycache__/
-.DS_Store
+runs/
