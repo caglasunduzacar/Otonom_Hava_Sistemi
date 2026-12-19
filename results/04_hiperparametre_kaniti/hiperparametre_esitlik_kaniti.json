@@ -1,11 +1,13 @@
-{
-  "yolov9s_seed777": {
-    "model": "/content/drive/MyDrive/Yeni_Proje_UAV_YOLO_3Seed/runs/yolov9s_seed777/weights/last.pt",
-    "epochs": 100,
-    "imgsz": 640,
-    "batch": 16,
-    "close_mosaic": 10,
-    "optimizer": "AdamW",
-    "lr0": 0.001
+[
+  {
+    "run_name":"yolov9s_seed777",
+    "arch":"yolov9s",
+    "seed":777,
+    "epochs":100,
+    "imgsz":640,
+    "batch":16,
+    "close_mosaic":10,
+    "optimizer":"AdamW",
+    "lr0":0.001
   }
-}
+]

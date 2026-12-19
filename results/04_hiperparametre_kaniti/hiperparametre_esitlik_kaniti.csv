@@ -1,0 +1,2 @@
+run_name,arch,seed,epochs,imgsz,batch,close_mosaic,optimizer,lr0
+yolov9s_seed777,yolov9s,777,100,640,16,10,AdamW,0.001

@@ -1,2 +1,0 @@
-model,seed,best_mAP50,best_mAP50_95,best_pt
-yolov9s,777,0.87439,0.59704,/content/drive/MyDrive/Yeni_Proje_UAV_YOLO_3Seed/yolov9s_seed777/best.pt
