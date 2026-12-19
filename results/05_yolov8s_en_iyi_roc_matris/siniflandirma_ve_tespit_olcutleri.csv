@@ -1,0 +1,4 @@
+Sinif_ID,Sinif,TP,FP_toplam,FN_toplam,Precision,Recall,F1_Skoru,TNR_Specificity_3x3,mAP50,mAP50_95
+0,Tehdit,166,48,26,0.785,0.8594,0.8205,1.0,0.8322,0.6168
+1,Notr,23,3,8,0.9231,0.7742,0.8421,1.0,0.7683,0.4671
+2,Dost,130,20,24,0.8865,0.8247,0.8545,0.9947,0.8162,0.5769
