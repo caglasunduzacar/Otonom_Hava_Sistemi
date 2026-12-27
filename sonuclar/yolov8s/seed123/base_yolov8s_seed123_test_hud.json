@@ -1,0 +1,57 @@
+{
+  "summary": {
+    "model": "yolov8s_seed123 (base)",
+    "weight": "/content/drive/MyDrive/Yeni_Proje_UAV_YOLO_3Seed/YOLOV8_TAM_YEDEK/Yeni_Proje_UAV_YOLO_3Seed/content_runs_yedek/yolov8s_seed123/weights/best.pt",
+    "test_P": 0.8649,
+    "test_R": 0.8194,
+    "test_mAP50": 0.8056,
+    "test_mAP50_95": 0.5536
+  },
+  "classes": [
+    {
+      "Class_ID": 0,
+      "Class_Name": "Tehdit",
+      "P": 0.785,
+      "R": 0.8594,
+      "F1": 0.8205,
+      "mAP50": 0.8322,
+      "mAP50_95": 0.6168
+    },
+    {
+      "Class_ID": 1,
+      "Class_Name": "Notr",
+      "P": 0.9231,
+      "R": 0.7742,
+      "F1": 0.8421,
+      "mAP50": 0.7683,
+      "mAP50_95": 0.4671
+    },
+    {
+      "Class_ID": 2,
+      "Class_Name": "Dost",
+      "P": 0.8865,
+      "R": 0.8247,
+      "F1": 0.8545,
+      "mAP50": 0.8162,
+      "mAP50_95": 0.5769
+    }
+  ],
+  "hud": {
+    "Kritik": 1,
+    "Yuksek": 133,
+    "Orta": 21,
+    "Dusuk": 83
+  },
+  "kritik_frames": [
+    {
+      "image": "pic_1121_jpg.rf.c1ad5c6318ceb23bb594d3ccd0d9866b.jpg",
+      "min_d": 0.2348,
+      "pred_threat": 1,
+      "pred_friendly": 1,
+      "gt_has_threat_and_friendly": false,
+      "gt_classes": [
+        0
+      ]
+    }
+  ]
+}

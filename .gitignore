@@ -1,0 +1,7 @@
+*.pt
+*.pth
+*.onnx
+*.zip
+*.tar*
+__pycache__/
+.ipynb_checkpoints/

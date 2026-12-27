@@ -1,0 +1,2 @@
+model,seed,best_mAP50,best_mAP50_95,best_pt
+yolo11s,42,0.8695,0.59385,/content/drive/MyDrive/Yeni_Proje_UAV_YOLO_3Seed/yolo11s_seed42/best.pt
