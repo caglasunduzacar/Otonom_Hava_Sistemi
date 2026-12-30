@@ -7,6 +7,7 @@ Bu depo, **Otonom Sistemlerde Nesne Tabanlı Tehdit Algılama ve Durumsal Farkı
 * **Tohumlar (Seeds):** `42`, `123`, `777`
 * **Sınıf Şeması:** `0: Tehdit`, `1: Nötr`, `2: Dost`
 * **Veri Bölünmesi:** `Sabit_Split_UAV` (`fixed_data.yaml`; 1.705 eğitim, 956 doğrulama, 238 izole test görüntüsü)
+* Ablasyon:`YOLOv8s seed123` için, 1. hsv=0 , 2.mozaic=0
 * **Dışarıda Bırakılanlar:** Eski hava durumu/augmentasyon deneyleri (sis, yağmur vb.), `YOLOv8n`, `RT-DETR`, `ince_ayar` kopyaları ve büyük ağırlık dosyaları (`.pt`, `.onnx`, arşivler)
 
 ## Depo Yapısı
