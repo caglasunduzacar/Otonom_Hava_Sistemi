@@ -3,7 +3,7 @@ from ultralytics import YOLO
 
 DATA_YAML = "/content/Sabit_Split_UAV/fixed_data.yaml"
 SEEDS = [42, 123, 777]
-SAVE_DIR = Path("/content/drive/MyDrive/Yeni_Proje_UAV_YOLO_3Seed/content_runs_yedek")
+SAVE_DIR = Path("/content/drive/MyDrive/Yeni_Proje_UAV_YOLO_3Seed/runs")
 
 for seed in SEEDS:
     model = YOLO("yolov8s.pt")

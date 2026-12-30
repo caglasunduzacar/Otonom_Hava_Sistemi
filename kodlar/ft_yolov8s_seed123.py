@@ -1,7 +1,7 @@
 from pathlib import Path
 from ultralytics import YOLO
 
-BASE_WEIGHTS = "/content/drive/MyDrive/Yeni_Proje_UAV_YOLO_3Seed/content_runs_yedek/yolov8s_seed123/weights/best.pt"
+BASE_WEIGHTS = "/content/drive/MyDrive/Yeni_Proje_UAV_YOLO_3Seed/yolov8s_seed123/best.pt"
 DATA_YAML = "/content/Sabit_Split_UAV/fixed_data.yaml"
 SAVE_DIR = Path("/content/drive/MyDrive/Otonom_Hava_Sistemi_Runs/ft")
 

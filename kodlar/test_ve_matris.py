@@ -3,10 +3,15 @@ from pathlib import Path
 from ultralytics import YOLO
 
 WEIGHTS = {
-    "yolov8s_seed42": "/content/drive/MyDrive/Yeni_Proje_UAV_YOLO_3Seed/content_runs_yedek/yolov8s_seed42/weights/best.pt",
-    "yolov8s_seed123": "/content/drive/MyDrive/Yeni_Proje_UAV_YOLO_3Seed/content_runs_yedek/yolov8s_seed123/weights/best.pt",
-    "yolov8s_seed777": "/content/drive/MyDrive/Yeni_Proje_UAV_YOLO_3Seed/content_runs_yedek/yolov8s_seed777/weights/best.pt",
-    "yolov8s_seed123_ft": "/content/drive/MyDrive/Otonom_Hava_Sistemi_Runs/ft/yolov8s_seed123_ft/weights/best.pt",
+    "yolov8s_seed42": "/content/drive/MyDrive/Yeni_Proje_UAV_YOLO_3Seed/yolov8s_seed42/best.pt",
+    "yolov8s_seed123": "/content/drive/MyDrive/Yeni_Proje_UAV_YOLO_3Seed/yolov8s_seed123/best.pt",
+    "yolov8s_seed777": "/content/drive/MyDrive/Yeni_Proje_UAV_YOLO_3Seed/yolov8s_seed777/best.pt",
+    "yolov9s_seed42": "/content/drive/MyDrive/Yeni_Proje_UAV_YOLO_3Seed/yolov9s_seed42/best.pt",
+    "yolov9s_seed123": "/content/drive/MyDrive/Yeni_Proje_UAV_YOLO_3Seed/yolov9s_seed123/best.pt",
+    "yolov9s_seed777": "/content/drive/MyDrive/Yeni_Proje_UAV_YOLO_3Seed/yolov9s_seed777/best.pt",
+    "yolo11s_seed42": "/content/drive/MyDrive/Yeni_Proje_UAV_YOLO_3Seed/yolo11s_seed42/best.pt",
+    "yolo11s_seed123": "/content/drive/MyDrive/Yeni_Proje_UAV_YOLO_3Seed/yolo11s_seed123/best.pt",
+    "yolo11s_seed777": "/content/drive/MyDrive/Yeni_Proje_UAV_YOLO_3Seed/yolo11s_seed777/best.pt",
 }
 SPLITS = {
     "valid": "/content/Sabit_Split_UAV/valid/images",
@@ -96,7 +101,6 @@ if __name__ == "__main__":
                     continue
                 TP, NG, NP, cm, p, r, f1 = evaluate(model, str(s_dir))
                 row = [name, split, *TP, *NG, *NP, round(p, 4), round(r, 4), round(f1, 4)]
-                print(row)
-                sum_w.writerow(row)
+                print(row); sum_w.writerow(row)
                 for gi, cname in enumerate(CLASS_NAMES):
                     cm_w.writerow([name, split, cname, *cm[gi]])
