@@ -1,0 +1,3 @@
+Deney,Aciklama,En_Iyi_Epoch,Precision,Recall,mAP50,mAP50_95
+yolov8s_seed123_no_hsv,"HSV Kapali (hsv_h=0, hsv_s=0, hsv_v=0)",89,0.8517,0.8118,0.8562,0.58
+yolov8s_seed123_no_mosaic,"Mosaic Kapali (mosaic=0.0, close_mosaic=0)",61,0.8706,0.7912,0.8447,0.5496
