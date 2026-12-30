@@ -11,7 +11,7 @@ model.train(
     patience=20,
     imgsz=640,
     batch=16,
-    optimizer="AdamW"
+    optimizer="AdamW",
     lr0=0.001,
     cos_lr=True,
     box=7.5,
